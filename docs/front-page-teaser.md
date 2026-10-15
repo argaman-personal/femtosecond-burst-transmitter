@@ -1,0 +1,3 @@
+# Front-Page Teaser (Draft 5)
+
+Three million dollars. One joule per millisecond from a ten-point-six-micron CO2 laser: a kilowatt average, a terawatt peak, a sub-meter spot at three hundred kilometers. Fiber at fifteen fifty nanometers runs three hundred thirty-three thousand dollars per average watt. The sub-terahertz cavity, a million per watt. A thirty-two-meter terahertz array, eleven billion per watt. HAARP radiates at eighty-one dollars per watt — but only by bouncing. Shifting a category-three eyewall one percent costs one hundred fifty-seven terajoules; a gigawatt optical average delivers it in forty-four hours. The eyewall's Q is ten eighty. It already rings.
